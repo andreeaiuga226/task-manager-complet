@@ -1,24 +1,16 @@
-# README
+# Advanced Task Manager 
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a comprehensive task management application built to demonstrate advanced CRUD operations in Ruby on Rails.
+It goes beyond simple text storage by implementing multiple data types for better task organization.
 
-Things you may want to cover:
+ Key Features:
+- **Smart Tracking:** Mark tasks as completed using a checkbox (Boolean implementation).
+- **Deadlines:** Set due dates for tasks using a built-in calendar picker (Date implementation).
+- **Prioritization:** Assign numeric priority levels to organize workflow (Integer implementation).
+- **Full Control:** Create, Read, Update, and Delete tasks easily.
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Technical Stack:
+- **Framework:** Ruby on Rails
+- **Language:** Ruby
+- **Database:** SQLite
+- **Concepts:** MVC Architecture, RESTful Routes, ActiveRecord Migrations.
